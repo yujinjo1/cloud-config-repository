@@ -1,0 +1,12 @@
+
+#Application 
+spring:
+  datasource:
+    username: root
+    password: 0000
+
+    jpa:
+      hibernate:
+        ddl-auto: create
+        dialect: org.hibernate.dialect.MySQLDialect
+      show-sql: true
